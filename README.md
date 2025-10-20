@@ -1,2 +1,14 @@
-# Cloud-Storage-Task
-This repository contains screenshots and notes for Cloud Storage Task as part of internship
+# Internship Task 1
+This repository contains all the files for my Internship Task 1.
+
+## Contents
+- Screenshots of work completed
+- Documentation of steps followed
+- Tools used and learning summary
+
+## Tools Used
+- Python
+- Excel
+
+## Author
+Dunti Sarath Sai Chowdary Kantamneni
