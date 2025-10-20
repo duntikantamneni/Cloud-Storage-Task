@@ -1,0 +1,15 @@
+Task 1: Create a Cloud Storage Bucket and Upload Files
+
+Steps Followed:
+1. Created a free account on Google Cloud.
+2. Created a new project “My First Project”.
+3. Opened Cloud Storage and created a new bucket named “cloud-storage-dunti”.
+4. Uploaded a sample image file named “dunti passport pic.jpg”.
+5. Made it public and copied the public link.
+6. Verified the file accessibility in incognito mode.
+
+Public File URL:
+https://storage.cloud.google.com/cloud-storage-dunti/dunti%20passport%20pic.jpg
+
+Outcome:
+Successfully understood and implemented Cloud Object Storage using Google Cloud.
